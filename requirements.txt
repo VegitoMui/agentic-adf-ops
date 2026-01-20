@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+pydantic
+requests
+azure-identity
+azure-mgmt-datafactory
+azure-keyvault-secrets
+faiss-cpu
+opentelemetry-sdk
