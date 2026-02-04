@@ -21,7 +21,12 @@ def run_agent(
         error_code=error_code,
         error_message=error_message,
     )
-
+    # THINK
     decision = think(context)
+
     outcome = act(decision, context)
+
+
     learn(context, decision, outcome)
+
+
